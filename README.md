@@ -28,7 +28,4 @@ The React app (`todo-app.jsx`) is already wired to call
 before you load the app — it fetches on mount and will show a banner if
 it can't reach the server.
 
-Note: the artifact preview inside Claude can't reach `localhost:3001`
-(different sandbox), so to see it working end-to-end, run both pieces
-on your own machine — this backend with `npm start`, and the React app
-in your own React project (e.g. via Vite or Create React App).
+
